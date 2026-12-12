@@ -10,6 +10,6 @@ require (
 require go.yaml.in/yaml/v3 v3.0.5 // indirect
 
 require (
-	github.com/mmcdole/goxpp/v2 v2.0.0
+	github.com/mmcdole/goxpp/v2 v2.1.0
 	golang.org/x/text v0.41.0 // indirect
 )
